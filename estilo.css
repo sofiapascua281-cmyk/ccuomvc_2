@@ -1,0 +1,15 @@
+.iconos {
+  display: flex;
+  justify-content: space-around; /* distribuye los íconos de forma horizontal */
+  align-items: center;
+  margin: 20px;
+  background-color: rgb(69, 118, 209);
+  color: aliceblue;
+}
+
+.icono {
+  text-align: center;
+  font-size: 18px;
+  padding: 10px;
+  
+}
